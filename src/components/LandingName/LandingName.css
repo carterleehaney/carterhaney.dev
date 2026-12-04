@@ -68,18 +68,6 @@
 	box-shadow: 0 4px 20px rgba(255, 255, 255, 0.15);
 }
 
-.cta-secondary {
-	background: transparent;
-	color: #ffffff;
-	border: 2px solid rgba(255, 255, 255, 0.4);
-}
-
-.cta-secondary:hover {
-	border-color: #ffffff;
-	transform: translateY(-2px);
-	box-shadow: 0 4px 20px rgba(255, 255, 255, 0.1);
-}
-
 /* Responsive adjustments */
 @media (max-width: 768px) {
 	.landing-name-text {

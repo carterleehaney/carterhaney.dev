@@ -16,14 +16,6 @@ export default function LandingName() {
 				<Link to="/projects" className="cta-button cta-primary">
 					View Projects
 				</Link>
-				<a 
-					href="/resume.pdf" 
-					className="cta-button cta-secondary"
-					target="_blank"
-					rel="noopener noreferrer"
-				>
-					Download Resume
-				</a>
 			</div>
 		</div>
 	);

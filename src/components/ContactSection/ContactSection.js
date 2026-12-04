@@ -14,11 +14,6 @@ export default function ContactSection() {
 			icon: 'gh'
 		},
 		{
-			name: 'Blog',
-			url: 'https://blog.carterhaney.dev',
-			icon: '✎'
-		},
-		{
 			name: 'Twitter',
 			url: 'https://x.com/divinelumina',
 			icon: '𝕏'

@@ -78,33 +78,6 @@ html {
   scroll-padding-top: 80px;
 }
 
-.navbar-right {
-  flex-shrink: 0;
-}
-
-.blog-button {
-  background: #ffffff;
-  color: #000000;
-  text-decoration: none;
-  padding: 0.5rem 1.25rem;
-  border-radius: 6px;
-  font-weight: 600;
-  font-size: 0.95rem;
-  letter-spacing: 0.03em;
-  transition: all 0.2s ease;
-  display: inline-block;
-}
-
-.blog-button:hover {
-  background: #f0f0f0;
-  transform: translateY(-1px);
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
-}
-
-.blog-button:active {
-  transform: translateY(0);
-}
-
 /* Mobile Responsive */
 @media (max-width: 968px) {
   .navbar {
@@ -120,11 +93,6 @@ html {
   }
 
   .navbar-links a {
-    font-size: 0.9rem;
-  }
-
-  .blog-button {
-    padding: 0.45rem 1rem;
     font-size: 0.9rem;
   }
 }
@@ -156,20 +124,6 @@ html {
   .navbar-links a {
     font-size: 0.85rem;
   }
-
-  .navbar-right {
-    width: 100%;
-    display: flex;
-    justify-content: center;
-  }
-
-  .blog-button {
-    padding: 0.5rem 1.5rem;
-    font-size: 0.9rem;
-    width: 100%;
-    max-width: 200px;
-    text-align: center;
-  }
 }
 
 @media (max-width: 480px) {
@@ -187,9 +141,5 @@ html {
 
   .navbar-links a {
     font-size: 0.8rem;
-  }
-
-  .blog-button {
-    font-size: 0.85rem;
   }
 }

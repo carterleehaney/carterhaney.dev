@@ -22,20 +22,7 @@ export default function NavBar() {
 					<li><a href="/">Home</a></li>
 					<li><a href="/certifications">/certifications</a></li>
 					<li><a href="/projects">/projects</a></li>
-<li><a href={`${process.env.PUBLIC_URL || ''}/resume.pdf`}>/resume</a></li>
 				</ul>
-			</div>
-
-			<div className="navbar-right">
-				<a
-					href="https://blog.carterhaney.dev"
-					className="blog-button"
-					target="_blank"
-					rel="noopener noreferrer"
-					tabIndex={-1}
-				>
-					Blog
-				</a>
 			</div>
 		</nav>
 	);
