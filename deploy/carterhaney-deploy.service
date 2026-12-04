@@ -1,0 +1,8 @@
+[Unit]
+Description=Deploy carterhaney.dev from GitHub if main has changed
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/carterhaney.dev/deploy/auto-deploy.sh
